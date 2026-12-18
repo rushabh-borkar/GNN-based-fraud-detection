@@ -7,3 +7,8 @@ predictions.csv
 
 .idea/
 Original-Research.ipynb
+
+.idea/
+.venv/
+.venv-win/
+Original-Research.ipynb
